@@ -348,3 +348,9 @@ Maintenance release (version bump only).
 <!-- tag: 0.6.37 | target: 3104373c6ec92acc5fd4bc5220647057068a4545 | prerelease: false -->
 
 - eAgreement `cancelAgreementUsingPOST`: added optional `agreementStartDate` parameter, inserted before `agreementType` (callers passing `agreementType` positionally must add an argument)
+
+## [MISSING] 0.6.38 (2026-12-01)
+
+<!-- tag: 0.6.38 | target: e66a8da91f58050a8de5ba915f92694f197069c6 | prerelease: false -->
+
+- Support @icure/api 8.18.x: widened the peerDependencies range to >=8.4.8 <8.19.0
