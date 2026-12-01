@@ -349,7 +349,7 @@ Maintenance release (version bump only).
 
 - eAgreement `cancelAgreementUsingPOST`: added optional `agreementStartDate` parameter, inserted before `agreementType` (callers passing `agreementType` positionally must add an argument)
 
-## [MISSING] 0.6.38 (2026-12-01)
+## 0.6.38 (2026-12-01)
 
 <!-- tag: 0.6.38 | target: e66a8da91f58050a8de5ba915f92694f197069c6 | prerelease: false -->
 
