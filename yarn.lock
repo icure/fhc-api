@@ -23,13 +23,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@icure/api@npm:~8.17.0":
-  version: 8.17.0
-  resolution: "@icure/api@npm:8.17.0"
+"@icure/api@npm:~8.18.0":
+  version: 8.18.0
+  resolution: "@icure/api@npm:8.18.0"
   dependencies:
     date-fns: "npm:^2.23.0"
     libphonenumber-js: "npm:^1.7.18"
-  checksum: 10c0/f8b0851e80803e1cf1e6da44e1a62f33c851efb0afc03996a38671bf93991e7960d854a033c5accde1197e3c76e2bb460ae67c5182f8fe1aeed74d68b7ffd2b9
+  checksum: 10c0/013e75eaa5dcc676fc39abfa34ef3f1fcc009c3dbb0cd022875103bcf504c842c04a20716c39bff4fe494396883ab68f0429cfe78fd0e04725af0fa94ebc497b
   languageName: node
   linkType: hard
 
@@ -37,7 +37,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@icure/be-fhc-api@workspace:."
   dependencies:
-    "@icure/api": "npm:~8.17.0"
+    "@icure/api": "npm:~8.18.0"
     "@types/chai": "npm:^4.1.4"
     "@types/form-data": "npm:^2.2.1"
     "@types/lodash": "npm:^4.14.182"
@@ -58,7 +58,7 @@ __metadata:
     ts-node: "npm:^10.7.0"
     typescript: "npm:^5.8.3"
   peerDependencies:
-    "@icure/api": ">=8.4.8 <8.18.0"
+    "@icure/api": ">=8.4.8 <8.19.0"
   languageName: unknown
   linkType: soft
 
