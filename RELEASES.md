@@ -354,3 +354,9 @@ Maintenance release (version bump only).
 <!-- tag: 0.6.38 | target: e66a8da91f58050a8de5ba915f92694f197069c6 | prerelease: false -->
 
 - Support @icure/api 8.18.x: widened the peerDependencies range to >=8.4.8 <8.19.0
+
+## [MISSING] 0.6.39 (2026-12-09)
+
+<!-- tag: 0.6.39 | target: 58b41cbb3f52ebd4558a8d166f4e595cc726a4df | prerelease: false -->
+
+- eAgreement `argueAgreementUsingPOST`, `askAgreementUsingPOST`, `completeAgreementUsingPOST`, `extendAgreementUsingPOST`: `prescriberFirstName` is now optional (`string | undefined`, position unchanged), matching freehealth-connector
