@@ -366,3 +366,9 @@ Maintenance release (version bump only).
 <!-- tag: 0.6.40 | target: 5e74c47715f9299c27db48da722aeeab847bc01e | prerelease: false -->
 
 - ⚠️ Behaviour change: `getPrescriptionUsingGET` (GET `/recipe/{rid}`) now requires the `X-FHC-keystoreId` and `X-FHC-passPhrase` headers and only returns prescriptions loaded by the same keystore. New signature: `getPrescriptionUsingGET(xFHCKeystoreId, xFHCPassPhrase, rid, xFHCVendorName?, xFHCPackageVersion?)`; callers using `getPrescriptionUsingGET(rid)` must be updated
+
+## [MISSING] 0.6.41 (2026-12-10)
+
+<!-- tag: 0.6.41 | target: 2c838c896f338387cbc429b8418412012ddb1b09 | prerelease: false -->
+
+- Vaccinnet `addVaccinationsUsingPOST`: new optional trailing parameter `patientGender` (`"male" | "female" | "unknown" | "changed"`), matching freehealth-connector master. The backend now sends the patient's sex to Vaccinnet instead of always male; when omitted it defaults to `unknown`
