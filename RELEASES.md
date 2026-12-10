@@ -361,7 +361,7 @@ Maintenance release (version bump only).
 
 - eAgreement `argueAgreementUsingPOST`, `askAgreementUsingPOST`, `completeAgreementUsingPOST`, `extendAgreementUsingPOST`: `prescriberFirstName` is now optional (`string | undefined`, position unchanged), matching freehealth-connector
 
-## [MISSING] 0.6.40 (2026-12-10)
+## 0.6.40 (2026-12-10)
 
 <!-- tag: 0.6.40 | target: 5e74c47715f9299c27db48da722aeeab847bc01e | prerelease: false -->
 
