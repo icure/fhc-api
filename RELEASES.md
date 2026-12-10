@@ -367,7 +367,7 @@ Maintenance release (version bump only).
 
 - ⚠️ Behaviour change: `getPrescriptionUsingGET` (GET `/recipe/{rid}`) now requires the `X-FHC-keystoreId` and `X-FHC-passPhrase` headers and only returns prescriptions loaded by the same keystore. New signature: `getPrescriptionUsingGET(xFHCKeystoreId, xFHCPassPhrase, rid, xFHCVendorName?, xFHCPackageVersion?)`; callers using `getPrescriptionUsingGET(rid)` must be updated
 
-## [MISSING] 0.6.41 (2026-12-10)
+## 0.6.41 (2026-12-10)
 
 <!-- tag: 0.6.41 | target: 2c838c896f338387cbc429b8418412012ddb1b09 | prerelease: false -->
 
