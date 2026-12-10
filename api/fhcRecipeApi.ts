@@ -312,14 +312,30 @@ export class fhcRecipeApi {
   /**
    *
    * @summary getPrescription
+   * Only returns prescriptions loaded with the same keystore.
+   * @param xFHCKeystoreId X-FHC-keystoreId
+   * @param xFHCPassPhrase X-FHC-passPhrase
    * @param rid rid
+   * @param xFHCVendorName X-FHC-vendorName
+   * @param xFHCPackageVersion X-FHC-packageVersion
    */
-  getPrescriptionUsingGET(rid: string): Promise<PrescriptionFullWithFeedback> {
+  getPrescriptionUsingGET(
+    xFHCKeystoreId: string,
+    xFHCPassPhrase: string,
+    rid: string,
+    xFHCVendorName?: string,
+    xFHCPackageVersion?: string
+  ): Promise<PrescriptionFullWithFeedback> {
     let _body = null
 
     const _url =
       this.host + `/recipe/${encodeURIComponent(String(rid))}` + "?ts=" + new Date().getTime()
     let headers = this.headers
+    xFHCKeystoreId && (headers = headers.concat(new XHR.Header("X-FHC-keystoreId", xFHCKeystoreId)))
+    xFHCPassPhrase && (headers = headers.concat(new XHR.Header("X-FHC-passPhrase", xFHCPassPhrase)))
+    xFHCVendorName && (headers = headers.concat(new XHR.Header("X-FHC-vendorName", xFHCVendorName)))
+    xFHCPackageVersion &&
+      (headers = headers.concat(new XHR.Header("X-FHC-packageVersion", xFHCPackageVersion)))
     return XHR.sendCommand("GET", _url, headers, _body, this.fetchImpl)
       .then(doc => new PrescriptionFullWithFeedback(doc.body as JSON))
       .catch(err => this.handleError(err))
