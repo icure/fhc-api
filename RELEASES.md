@@ -360,3 +360,9 @@ Maintenance release (version bump only).
 <!-- tag: 0.6.39 | target: 58b41cbb3f52ebd4558a8d166f4e595cc726a4df | prerelease: false -->
 
 - eAgreement `argueAgreementUsingPOST`, `askAgreementUsingPOST`, `completeAgreementUsingPOST`, `extendAgreementUsingPOST`: `prescriberFirstName` is now optional (`string | undefined`, position unchanged), matching freehealth-connector
+
+## [MISSING] 0.6.40 (2026-12-10)
+
+<!-- tag: 0.6.40 | target: 5e74c47715f9299c27db48da722aeeab847bc01e | prerelease: false -->
+
+- ⚠️ Behaviour change: `getPrescriptionUsingGET` (GET `/recipe/{rid}`) now requires the `X-FHC-keystoreId` and `X-FHC-passPhrase` headers and only returns prescriptions loaded by the same keystore. New signature: `getPrescriptionUsingGET(xFHCKeystoreId, xFHCPassPhrase, rid, xFHCVendorName?, xFHCPackageVersion?)`; callers using `getPrescriptionUsingGET(rid)` must be updated
