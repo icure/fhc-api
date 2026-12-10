@@ -57,6 +57,7 @@ export class fhcVaccinnetApi {
    * @param patientDateOfBirth patientDateOfBirth
    * @param softwareId softwareId
    * @param vaccinnetId vaccinnetId
+   * @param patientGender Patient sex (male, female, unknown or changed). Defaults to unknown.
    */
   addVaccinationsUsingPOST(
     xFHCKeystoreId: string,
@@ -74,7 +75,8 @@ export class fhcVaccinnetApi {
     patientDateOfBirth: number,
     softwareId: string,
     vaccinnetId: string,
-    body?: Array<VaccineInjection>
+    body?: Array<VaccineInjection>,
+    patientGender?: "male" | "female" | "unknown" | "changed"
   ): Promise<AddVaccinationsResponseType> {
     let _body = null
     _body = body
@@ -104,7 +106,8 @@ export class fhcVaccinnetApi {
         ? "&patientDateOfBirth=" + encodeURIComponent(String(patientDateOfBirth))
         : "") +
       (softwareId ? "&softwareId=" + encodeURIComponent(String(softwareId)) : "") +
-      (vaccinnetId ? "&vaccinnetId=" + encodeURIComponent(String(vaccinnetId)) : "")
+      (vaccinnetId ? "&vaccinnetId=" + encodeURIComponent(String(vaccinnetId)) : "") +
+      (patientGender ? "&patientGender=" + encodeURIComponent(String(patientGender)) : "")
     let headers = this.headers
     headers = headers
       .filter(h => h.header !== "Content-Type")
